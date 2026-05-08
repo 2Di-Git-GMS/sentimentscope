@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Helper scripts (bukan deliverable)
+patch_for_cpu_run.py
+nbconvert.log
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Model checkpoint dari training (besar, bisa di-regenerate)
+demogpt_imdb.pt
+
+# Hugging Face datasets cache
+.cache/
